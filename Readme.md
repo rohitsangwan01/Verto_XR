@@ -68,6 +68,16 @@ Thanks to everyone supporting VertoXR development:
 - **[@compumatter](https://github.com/compumatter)**
 ---
 
+## 💬 Need Help?
+
+Having trouble setting up or using VertoXR? Join our Discord community for troubleshooting, support, feature discussions, and help from other VertoXR users.
+
+<p align="center">
+  <a href="https://discord.gg/pmAErJmGk5">
+    <img src="https://img.shields.io/badge/Join%20Discord-Community-%235865F2?logo=discord&logoColor=white" alt="Join Discord" />
+  </a>
+</p>
+
 ## Related Links
 
 - https://vertoxr.com/  
